@@ -2,11 +2,18 @@
 import { TypeAnimation } from 'react-type-animation';
 import Image from 'next/image';
 import { motion } from 'framer-motion';
+import MatrixBackground from '../shared/MatrixBackground';
 
 const Hero = () => {
+
   return (
-    <section className="min-h-screen flex items-center pt-30 lg:pt-40">
-      <div className="max-w-7xl mx-auto px-6 lg:px-10 w-full">
+    <section className="relative min-h-screen flex items-center pt-30 lg:pt-40 pb-30 overflow-hidden ">
+      <MatrixBackground />
+
+      {/* <div className="absolute inset-0 bg-[#050505]/30 z-[1]" /> */}
+
+      <div className="absolute inset-0 z-1 bg-[radial-gradient(circle_at_center,rgba(220,38,38,0.05),transparent_75%)]" />
+      <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-10 w-full">
         <div className="grid lg:grid-cols-2 items-center gap-16">
           {/* Left Content */}
           <motion.div
@@ -51,7 +58,7 @@ const Hero = () => {
                 rel="noopener noreferrer"
                 className="border-b border-red-500 pb-1 text-zinc-300 hover:text-white transition"
               >
-                Download CV
+                Download Resume
               </a>
             </div>
           </motion.div>
@@ -63,15 +70,15 @@ const Hero = () => {
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 1 }}
           >
-            <div className="relative  mt-6 lg:mt-0">
+            <div className="relative  mt-16 lg:mt-0">
               {/* Glow */}
-              <div className="absolute inset-0 bg-red-600/20 blur-[120px] rounded-full"></div>
+              <div className="absolute inset-0 bg-red-600/20 blur-[200px] rounded-full"></div>
 
               {/* Outer Ring */}
-              <div className="absolute -inset-8  rounded-full border border-red-500/20"></div>
+              <div className="absolute -inset-8  rounded-full border-2 lg:border border-red-500/20"></div>
 
               {/* Inner Ring */}
-              <div className="absolute -inset-16 rounded-full border border-red-500/10"></div>
+              <div className="absolute -inset-16 rounded-full border-2 lg:border border-red-500/10"></div>
 
               {/* Image */}
               <motion.div
@@ -80,7 +87,7 @@ const Hero = () => {
                   y: [0, -15, 0],
                 }}
                 transition={{
-                  duration: 4,
+                  duration: 3,
                   repeat: Infinity,
                   ease: 'easeInOut',
                 }}
@@ -91,13 +98,14 @@ const Hero = () => {
                   width={250}
                   height={250}
                   priority
-                  className="rounded-full  w-62.5 h-62.5 md:w-87.5 md:h-87.5  object-cover border border-red-500/20"
+                  className="rounded-full  w-60 h-60 md:w-87.5 md:h-87.5  object-cover border  border-red-500/20 rotate-3"
                 />
               </motion.div>
             </div>
           </motion.div>
         </div>
       </div>
+      
     </section>
   );
 };

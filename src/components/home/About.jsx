@@ -7,7 +7,7 @@ import { LuBoxes } from 'react-icons/lu';
 
 const About = () => {
   return (
-    <section id="about" className="lg:py-40 py-30 border-zinc-900">
+    <section id="about" className="lg:pb-40 pb-30 pt-30 border-zinc-900">
       <div className="max-w-7xl mx-auto px-6 lg:px-10">
         <div className="grid lg:grid-cols-2 gap-16 items-center">
           {/* Image */}

@@ -4,9 +4,9 @@ import Link from 'next/link';
 import { useEffect, useState } from 'react';
 import { HiOutlineMenuAlt3, HiX } from 'react-icons/hi';
 
-import { FaGithub, FaLinkedinIn, FaFacebookF } from 'react-icons/fa';
 
-import { FaXTwitter } from 'react-icons/fa6';
+
+
 
 const navLinks = [
   { name: 'About', href: '#about' },
@@ -17,6 +17,7 @@ const navLinks = [
 ];
 
 export default function Navbar() {
+  
   const [scrolled, setScrolled] = useState(false);
   const [isOpen, setIsOpen] = useState(false);
 
@@ -38,12 +39,12 @@ export default function Navbar() {
           : 'bg-transparent'
       }`}
     >
-      <nav className="max-w-7xl mx-auto px-6 lg:px-10 ">
+      <nav className="max-w-7xl mx-auto px-4 md:px-6 lg:px-10 ">
         <div className="h-20 md:h-24 flex items-center justify-between">
           {/* Logo */}
           <Link
             href="/"
-            className="text-3xl md:text-4xl font-extrabold tracking-tight lg:mr-60"
+            className="text-3xl md:text-4xl font-extrabold tracking-tight mr-0 lg:mr-10"
           >
             <span className="text-white">M</span>
             <span className="text-red-500">.</span>
@@ -64,52 +65,16 @@ export default function Navbar() {
             ))}
           </div>
 
-          {/* Desktop Right Side */}
-          <div className="hidden lg:flex items-center gap-3">
-            <a
-              href="https://github.com/CodeXMehedi"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="w-8 h-8 flex items-center justify-center rounded-full border border-red-500/20 bg-zinc-900/50 text-zinc-400 hover:text-red-500 hover:border-red-500/50 hover:shadow-[0_0_20px_rgba(255,0,0,0.25)] transition-all duration-300 hover:-translate-y-1"
-            >
-              <FaGithub />
-            </a>
-
-            <a
-              href="https://www.linkedin.com/in/kh-khalekuzzaman-56a98a418/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="w-8 h-8 flex items-center justify-center rounded-full border border-red-500/20 bg-zinc-900/50 text-zinc-400 hover:text-red-500 hover:border-red-500/50 hover:shadow-[0_0_20px_rgba(255,0,0,0.25)] transition-all duration-300 hover:-translate-y-1"
-            >
-              <FaLinkedinIn />
-            </a>
-
-            <a
-              href="https://x.com/YOUR_X"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="w-8 h-8 flex items-center justify-center rounded-full border border-red-500/20 bg-zinc-900/50 text-zinc-400 hover:text-red-500 hover:border-red-500/50 hover:shadow-[0_0_20px_rgba(255,0,0,0.25)] transition-all duration-300 hover:-translate-y-1"
-            >
-              <FaXTwitter />
-            </a>
-
-            <a
-              href="https://web.facebook.com/kh.k.mehedi"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="w-8 h-8 flex items-center justify-center rounded-full border border-red-500/20 bg-zinc-900/50 text-zinc-400 hover:text-red-500 hover:border-red-500/50 hover:shadow-[0_0_20px_rgba(255,0,0,0.25)] transition-all duration-300 hover:-translate-y-1"
-            >
-              <FaFacebookF />
-            </a>
+          
             <a
               href="#contact"
               onClick={() => setIsOpen(false)}
-              className="w-fit px-5 py-3 rounded-full border border-red-500/50 text-white"
+              className="hidden md:flex w-fit px-5 py-3 rounded-full border border-red-500/50 text-white"
             >
               {' '}
               Let's Talk{' '}
             </a>
-          </div>
+          
 
           {/* Mobile Button */}
           <button
@@ -122,9 +87,10 @@ export default function Navbar() {
       </nav>
 
       {/* Mobile Menu */}
+
       <div
         className={`md:hidden overflow-hidden transition-all duration-500 ${
-          isOpen ? 'max-h-150' : 'max-h-0'
+          isOpen ? 'max-h-125 opacity-100' : 'max-h-0 opacity-0'
         }`}
       >
         <div className="bg-black/95 backdrop-blur-xl border-t border-red-500/10 px-6 py-6">
@@ -141,39 +107,7 @@ export default function Navbar() {
             ))}
 
             {/* Mobile Social */}
-            <div className="flex items-center gap-4 pt-2">
-              <a
-                href="https://github.com/YOUR_GITHUB"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <FaGithub className="text-zinc-400 hover:text-red-500 text-xl transition" />
-              </a>
 
-              <a
-                href="https://linkedin.com/in/YOUR_LINKEDIN"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <FaLinkedinIn className="text-zinc-400 hover:text-red-500 text-xl transition" />
-              </a>
-
-              <a
-                href="https://x.com/YOUR_X"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <FaXTwitter className="text-zinc-400 hover:text-red-500 text-xl transition" />
-              </a>
-
-              <a
-                href="https://facebook.com/YOUR_FACEBOOK"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <FaFacebookF className="text-zinc-400 hover:text-red-500 text-xl transition" />
-              </a>
-            </div>
             <a
               href="#contact"
               onClick={() => setIsOpen(false)}

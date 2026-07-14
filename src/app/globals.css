@@ -1,10 +1,65 @@
-@import "tailwindcss";
+@import 'tailwindcss';
 
 html {
   scroll-behavior: smooth;
 }
+/* @custom-variant dark (&:where(.dark, .dark *)); */
+:root {
+  /* Light Mode */
+  --background: #050505;
+  --foreground: #ffffff;
+}
+
+/* Dark Mode */
+/* .dark {
+  --background: ;
+  --foreground: ;
+} */
 
 body {
-  background: #050505;
-  color: white;
+  background: var(--background);
+  color: var(--foreground);
+}
+/* আপনার গ্লোবাল সিএসএস ফাইলে এটা সাময়িকভাবে যোগ করুন */
+/* * {
+  outline: 1px solid red !important;
+} */
+/* বর্ডার যেন উইডথ বাড়িয়ে না দেয় */
+/* section,
+nav,
+header,
+footer,
+main {
+  outline: 2px solid red !important;
+  outline-offset: -2px; 
+} */
+
+
+html,
+body {
+  max-width: 100% !important;
+  overflow-x: hidden !important;
+  position: relative;
+}
+
+.matrix-column {
+  position: absolute;
+  top: -20%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+
+  animation: matrixRain linear infinite;
+
+  filter: blur(0.5px);
+}
+
+@keyframes matrixRain {
+  from {
+    transform: translateY(-10%);
+  }
+
+  to {
+    transform: translateY(120%);
+  }
 }

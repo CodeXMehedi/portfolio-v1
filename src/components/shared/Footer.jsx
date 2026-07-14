@@ -1,6 +1,7 @@
 'use client';
 
-import { FaGithub, FaLinkedin, FaFacebook } from 'react-icons/fa';
+import { FaGithub, FaLinkedin, FaFacebook, FaLinkedinIn, FaFacebookF } from 'react-icons/fa';
+import { FaXTwitter } from 'react-icons/fa6';
 
 const Footer = () => {
   return (
@@ -47,25 +48,36 @@ const Footer = () => {
             <a
               href="https://github.com/CodeXMehedi"
               target="_blank"
-              className="w-11 h-11 rounded-full border border-zinc-800 flex items-center justify-center hover:border-red-500 hover:text-red-500 transition"
+              rel="noopener noreferrer"
+              className="w-8 h-8 flex items-center justify-center rounded-full border border-red-500/20 bg-zinc-900/50 text-zinc-400 hover:text-red-500 hover:border-red-500/50 hover:shadow-[0_0_20px_rgba(255,0,0,0.25)] transition-all duration-300 hover:-translate-y-1"
             >
               <FaGithub />
             </a>
 
             <a
-              href="https://linkedin.com"
+              href="https://www.linkedin.com/in/kh-khalekuzzaman-56a98a418/"
               target="_blank"
-              className="w-11 h-11 rounded-full border border-zinc-800 flex items-center justify-center hover:border-red-500 hover:text-red-500 transition"
+              rel="noopener noreferrer"
+              className="w-8 h-8 flex items-center justify-center rounded-full border border-red-500/20 bg-zinc-900/50 text-zinc-400 hover:text-red-500 hover:border-red-500/50 hover:shadow-[0_0_20px_rgba(255,0,0,0.25)] transition-all duration-300 hover:-translate-y-1"
             >
-              <FaLinkedin />
+              <FaLinkedinIn />
+            </a>
+            <a
+              href="https://x.com/YOUR_X"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="w-8 h-8 flex items-center justify-center rounded-full border border-red-500/20 bg-zinc-900/50 text-zinc-400 hover:text-red-500 hover:border-red-500/50 hover:shadow-[0_0_20px_rgba(255,0,0,0.25)] transition-all duration-300 hover:-translate-y-1"
+            >
+              <FaXTwitter />
             </a>
 
             <a
-              href="https://facebook.com"
+              href="https://web.facebook.com/kh.k.mehedi"
               target="_blank"
-              className="w-11 h-11 rounded-full border border-zinc-800 flex items-center justify-center hover:border-red-500 hover:text-red-500 transition"
+              rel="noopener noreferrer"
+              className="w-8 h-8 flex items-center justify-center rounded-full border border-red-500/20 bg-zinc-900/50 text-zinc-400 hover:text-red-500 hover:border-red-500/50 hover:shadow-[0_0_20px_rgba(255,0,0,0.25)] transition-all duration-300 hover:-translate-y-1"
             >
-              <FaFacebook />
+              <FaFacebookF />
             </a>
           </div>
         </div>
